@@ -1,0 +1,6 @@
+{
+  "name": "SpaceStore",
+  "description": "المنصة الأكثر تميزاً لإنشاء المتاجر الإلكترونية المتكاملة بمصر والوطن العربي ومضاعفة المبيعات بسهولة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
